@@ -2,8 +2,8 @@
 #include <string.h>
 
 
-int setupDirectory(char *directoryPath[]){
-  printf("%s\n", directoryPath[2]);
+int setupDirectory(char *directoryPath){
+  printf("%s\n", directoryPath);
   return 0;
 }
 
@@ -16,7 +16,7 @@ int main(int argc, char *argv[]){
   }
 
   if(!strcmp(argv[argc-2],"setupDir")){
-    int output = setupDirectory(argv);
+    int output = setupDirectory(argv[argc-1]);
   }
 
 
