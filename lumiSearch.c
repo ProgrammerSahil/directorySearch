@@ -4,6 +4,7 @@
 
 int setupDirectory(char *directoryPath[]){
   printf("%s\n", directoryPath[2]);
+  return 0;
 }
 
 int main(int argc, char *argv[]){
